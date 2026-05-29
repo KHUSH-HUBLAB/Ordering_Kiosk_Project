@@ -1,0 +1,55 @@
+.pizza-card {
+  background: white;
+  border-radius: 15px;
+
+  padding: 20px;
+
+  box-shadow:
+    0 4px 10px
+      rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+}
+
+.pizza-card:hover {
+  transform: translateY(-5px);
+}
+
+.pizza-image {
+  font-size: 4rem;
+  text-align: center;
+}
+
+.pizza-card h3 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.pizza-card p {
+  text-align: center;
+}
+
+.price {
+  color: #ff5a1f;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.add-btn {
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  background: #ff5a1f;
+  color: white;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #e74c10;
+}

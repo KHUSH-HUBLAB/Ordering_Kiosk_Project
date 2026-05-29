@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  background: #f5f5f5;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+header {
+  background: #ff5a1f;
+
+  color: white;
+
+  padding: 20px;
+
+  text-align: center;
+}
+
+.container {
+  display: grid;
+
+  grid-template-columns:
+    2fr 1fr;
+
+  gap: 20px;
+
+  padding: 20px;
+}
+
+@media (
+  max-width: 900px
+) {
+  .container {
+    grid-template-columns:
+      1fr;
+  }
+}
+
+.confirmation {
+  background: white;
+
+  max-width: 600px;
+
+  margin: 50px auto;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow:
+    0 4px 12px
+      rgba(
+        0,
+        0,
+        0,
+        0.1
+      );
+}
+
+.confirmation h1 {
+  color: #27ae60;
+}
+
+.new-order-btn {
+  margin-top: 20px;
+
+  background: #ff5a1f;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
